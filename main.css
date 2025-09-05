@@ -1,0 +1,30 @@
+body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: rgb(41, 41, 41);
+            color: white;
+        }
+        .container {
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: rgb(41, 41, 41);
+            color: white;
+            border-color: white;
+            border-radius: 1px;
+            border-style: double;
+        }
+        button:hover {
+            background-color: #000000;
+        }
+        #status {
+            margin-top: 20px;
+            font-weight: bold;
+        }
